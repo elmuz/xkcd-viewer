@@ -16,7 +16,12 @@ The compiled binary will be available at `./target/release/xkcd-viewer`.
 cargo run --release
 ```
 
-Press any key to close the window.
+Press any key to close the window. If the comic cannot be fetched or decoded,
+the app shows the bundled offline comic instead. To preview that comic directly:
+
+```bash
+cargo run --release -- --offline
+```
 
 I personally add the following to my Niri configuration:
 
